@@ -15,10 +15,13 @@
 
 <p align="center">
 <a href="https://github.com/ppIsCoding/ZeroCraft" target="_blank">
-<img src="https://img.shields.io/badge/-ZeroCraft%20·%20AI%20零代码平台-181717?style=flat&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/-ZeroCraft%20%C2%B7%20AI%20%E9%9B%B6%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0-181717?style=flat&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/ppIsCoding/outreach-console" target="_blank">
+<img src="https://img.shields.io/badge/-Outreach%20Console%20%C2%B7%20Voice%20Ops-0B6B5F?style=flat&logo=github&logoColor=white" />
 </a>
 <a href="https://fronted-ivory.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/-P--Prism%20·%20超级智能体%20(在线体验)-6D28D9?style=flat&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/-P--Prism%20%C2%B7%20%E8%B6%85%E7%BA%A7%E6%99%BA%E8%83%BD%E4%BD%93%20(%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C)-6D28D9?style=flat&logo=vercel&logoColor=white" />
 </a>
 <a href="https://blog.csdn.net/2403_88856345?type=blog" target="_blank">
 <img src="https://img.shields.io/badge/-Blog-FC5531?style=flat&logo=csdn&logoColor=white" />
@@ -35,9 +38,10 @@
 
 - 🎓 大连工业大学 计算机科学与技术 本科（2024 - 2028），**GPA 3.76 / 4.00（专业前 5%）**
 - 🔭 专注 **Java 后端** 与 **AI 应用开发**：RAG、Tool Calling、MCP、多智能体编排都有落地项目
+- 🧩 **全栈交付**：Vue 3 + TypeScript + Spring Boot，能独立完成从页面、接口到联调的完整功能
 - 🤖 熟练使用 AI 辅助开发（Vibe Coding），关注 AI 生成结果的**可预测性**：护栏、结构化输出、可观测性、成本优化
 - 🌱 正在深入学习 **分布式系统** 与大模型工程化
-- 🎯 2026 目标：拿到一线厂后端实习 offer
+- 🎯 2026 目标：拿到一线厂后端 / 全栈实习 offer
 
 ---
 
@@ -55,13 +59,22 @@
 
 #### [P-Prism - 超级智能体](https://github.com/ppIsCoding/p-prism) | 独立开发 · [在线体验](https://fronted-ivory.vercel.app/)
 
-> 基于 Spring Boot 3 + Spring AI 的情感指导智能体，ReAct 模式自主调用工具完成复杂任务
+> 基于 Spring Boot 3 + Spring AI 的超级智能体，ReAct 模式自主调用工具完成复杂任务
 
-- 🧠 参考OpenManus 设计**分层 Agent 架构**（BaseAgent / ReActAgent / ToolCallAgent），自主规划、任务分解、循环执行
+- 🧠 参考 OpenManus 设计**分层 Agent 架构**（BaseAgent / ReActAgent / ToolCallAgent），自主规划、任务分解、循环执行
 - 🔧 基于 Spring AI 注解实现联网搜索、网页抓取、文件操作、PDF 生成等**多工具调用**
 - 📚 **RAG 查询增强**：多查询扩展 + 查询重写 + 上下文增强，显著提升检索召回率
 - 🌐 支持多轮对话与记忆持久化，已部署线上体验
   `Spring AI` `RAG` `PGVector` `Tool Calling` `MCP`
+
+#### [Outreach Console - 智能语音外呼任务看板](https://github.com/ppIsCoding/outreach-console) | 独立开发 · [在线体验](https://outreach-console-tawny.vercel.app)
+
+> 面向外呼运营的批量任务控制台：创建任务 → 监控进度 → 处置异常 → 查看结果；默认 mock，一键切换真实 Spring Boot 接口
+
+- 🧱 **全栈实现**：Vue 3 + TypeScript + Tailwind CSS + reka-ui + TanStack Query；Spring Boot 3.5 + MyBatis-Plus + H2/MySQL
+- 🔄 **实时与一致性**：WebSocket 推送任务进度，暂停/恢复采用乐观更新，失败自动回滚；筛选条件同步 URL
+- 🧪 **状态完整性**：覆盖加载、空数据、筛选无结果、请求失败、无权限 5 种状态；25 个单测、ESLint 0 告警
+  `Vue 3` `TypeScript` `Tailwind CSS` `Spring Boot` `WebSocket` `MyBatis-Plus`
 
 #### [AI 编程小助手](https://github.com/ppIsCoding/ai-code-helper) | 独立开发
 
@@ -102,7 +115,7 @@
 | **后端**   | Java, Spring Boot, MyBatis-Plus, Redis                       |
 | **AI/LLM** | Spring AI, LangChain4j, LangGraph4j, RAG (PGVector), Tool Calling, MCP, 通义千问, 百度AI |
 | **数据库** | MySQL, Redis, PGVector                                       |
-| **前端**   | Vue 3, React, 微信小程序                                     |
+| **前端**   | Vue 3, TypeScript, Tailwind CSS, TanStack Query, React, 微信小程序 |
 | **工程化** | Git, Linux, Docker, Maven, Prometheus, Grafana               |
 
 <p align="left">
