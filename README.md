@@ -1,7 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ppIsCoding/ppIsCoding/main/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/ppIsCoding/ppIsCoding/main/assets/header-light.svg" alt="ppIsCoding · Java Backend & AI Application" width="100%">
-</picture>
+<h1 align="center">Hi there 👋, I'm <em>ppIsCoding</em></h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Java+%E5%90%8E%E7%AB%AF+%2F+AI+%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91;Spring+AI+%C2%B7+LangChain4j+%C2%B7+RAG+%C2%B7+Agent;%E6%8A%8A+AI+%E5%8F%98%E6%88%90%E8%83%BD%E8%90%BD%E5%9C%B0%E7%9A%84%E4%BA%A7%E5%93%81" alt="Typing SVG" />
+</p>
+
+<p align="center">
+💻 Java 后端 | 🤖 AI 应用开发 | 🚀 Vibe Coding 实践者
+</p>
 
 <p align="center">
   <a href="https://github.com/ppIsCoding/ZeroCraft"><img src="https://img.shields.io/badge/-ZeroCraft%20%C2%B7%20AI%20%E9%9B%B6%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0-181717?style=flat&logo=github&logoColor=white" alt="ZeroCraft" /></a>
