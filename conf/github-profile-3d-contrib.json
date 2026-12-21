@@ -1,0 +1,40 @@
+[
+  {
+    "type": "normal",
+    "fileName": "profile-3d-light.svg",
+    "backgroundColor": "#F8FAFC",
+    "foregroundColor": "#0F172A",
+    "strongColor": "#0F172A",
+    "weakColor": "#64748B",
+    "radarColor": "#2563EB",
+    "growingAnimation": true,
+    "contribColors": ["#E2E8F0", "#BFDBFE", "#93C5FD", "#3B82F6", "#1D4ED8"],
+    "l10n": {
+      "commit": "提交",
+      "repo": "仓库",
+      "review": "评审",
+      "pullreq": "PR",
+      "issue": "Issue",
+      "contrib": "次贡献"
+    }
+  },
+  {
+    "type": "normal",
+    "fileName": "profile-3d-dark.svg",
+    "backgroundColor": "#0D1117",
+    "foregroundColor": "#E6EDF3",
+    "strongColor": "#E6EDF3",
+    "weakColor": "#8B949E",
+    "radarColor": "#58A6FF",
+    "growingAnimation": true,
+    "contribColors": ["#21262D", "#1E3A5F", "#2F6FDB", "#3B82F6", "#60A5FA"],
+    "l10n": {
+      "commit": "提交",
+      "repo": "仓库",
+      "review": "评审",
+      "pullreq": "PR",
+      "issue": "Issue",
+      "contrib": "次贡献"
+    }
+  }
+]
